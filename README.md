@@ -11,7 +11,6 @@ Estou na jornada de me tornar a minha melhor versão como desenvolvedor, focado 
 ---
 
 ### 📊 Minhas estatísticas do GitHub
-Aqui vai um truque de mestre: esses links geram imagens automáticas do seu perfil!
 
 ![Status do meu GitHub](https://github-readme-stats.vercel.app/api?username=Stwart-maker&show_icons=true&theme=radical)
 
